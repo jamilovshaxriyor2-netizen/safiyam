@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safiyam Sen Uchun... ✨</title>
+    <style>
+        /* Sahifalar silliq va aniq siljishi uchun */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #2b1055, #7597de);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        /* Har bir sahifa butun ekranni egallaydi va qotib qolmaydi */
+        .page-section {
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-sizing: border-box;
+            padding: 20px;
+        }
+
+        .card {
+            background: rgba(48, 25, 78, 0.85);
+            padding: 30px;
+            border-radius: 24px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+            text-align: center;
+            width: 100%;
+            max-width: 500px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-sizing: border-box;
+        }
+
+        .divider {
+            height: 6px;
+            background-color: #ff5e97;
+            border-radius: 3px;
+            margin: 0 auto 20px auto;
+            width: 100%;
+        }
+
+        /* Rasmlar kesilmasdan butun ko'rinishi uchun */
+        .album-img {
+            width: 100%;
+            max-height: 350px;
+            object-fit: contain;
+            border-radius: 16px;
+            border: 2px solid rgba(255, 255, 255, 0.2);
+            margin-bottom: 20px;
+            background-color: rgba(0,0,0,0.2);
+        }
+
+        /* Tugmalar o'rniga qotmaydigan HTML havolalar ishlatildi */
+        .btn {
+            background-color: #ff5e97;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px rgba(255, 94, 151, 0.4);
+            margin: 10px 5px;
+            display: inline-block;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .btn:hover {
+            background-color: #e0457b;
+        }
+
+        .btn-secondary {
+            background-color: #5a4b75;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.1s ease;
+        }
+
+        /* CSS orqali qochadigan tugma effekti (Xavfsiz va qotmaydi) */
+        .btn-secondary:hover {
+            transform: translate(120px, -60px);
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            text-align: justify;
+        }
+
+        .page-number {
+            font-size: 12px;
+            color: #ccc;
+            margin-top: 15px;
+        }
+
+        /* Musiqa uchun chiroyli va xavfsiz pleyer bloki */
+        .player-container {
+            margin: 15px 0;
+            background: rgba(0, 0, 0, 0.3);
+            padding: 10px;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1-SAHIFA: KIRISH -->
+    <section id="p-start" class="page-section">
+        <div class="card">
+            <h1>Safiyam, sen uchun... 🤍</h1>
+            <div class="divider"></div>
+            <p>Senga atalgan kichik bir dunyoga xush kelibsiz. Quyidagi pleyerdan musiqani yoqing va davom eting.</p>
+            
+            <div class="player-container">
+                <audio src="audio.mp3" controls loop style="width: 100%;"></audio>
+            </div>
+
+            <a href="#p-ask" class="btn">Davom etish ➡️</a>
+        </div>
+    </section>
+
+    <!-- 2-SAHIFA: TAYYORMISAN -->
+    <section id="p-ask" class="page-section">
+        <div class="card">
+            <h2>Kichik syurprizga tayyormisan? 😉</h2>
+            <div class="divider"></div>
+            <p>Davom etishdan oldin chin dildan javob ber...</p>
+            <div style="margin-top: 20px; min-height: 80px;">
+                <a href="#p-yagonam" class="btn">Ha, tayyorman! 🚀</a>
+                <a href="#p-yagonam" class="btn btn-secondary">Yo'q 🙈</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3-SAHIFA: HAMMASI SEN UCHUN YAGONAM -->
+    <section id="p-yagonam" class="page-section">
+        <div class="card">
+            <h2>Sening borliging baxt ✨</h2>
+            <div class="divider"></div>
+            <img src="rasm.jpg" class="album-img" alt="Yagonam">
+            <h3 style="color: #ff5e97; font-size: 22px; margin-bottom: 20px;">Hammasi sen uchun yagonam!</h3>
+            <a href="#p-x1" class="btn">Xotiralarni koʻrish ➡️</a>
+        </div>
+    </section>
+
+    <!-- 4-SAHIFA: XOTIRA 1 -->
+    <section id="p-x1" class="page-section">
+        <div class="card">
+            <h2>🌸 Baxtli lahzalar</h2>
+            <div class="divider"></div>
+            <img src="xotira1.jpg" class="album-img" alt="Xotira 1">
+            <p>Hayotning har bir soniyasi sen bilan goʻzal. Sening samimiy tabassuming dunyodagi eng chiroyli moʻjizadir.</p>
+            <a href="#p-x2" class="btn">Keyingi sahifa ➡️</a>
+            <div class="page-number">Xotira: 1/5</div>
+        </div>
+    </section>
+
+    <!-- 5-SAHIFA: XOTIRA 2 -->
+    <section id="p-x2" class="page-section">
+        <div class="card">
+            <h2>💫 Qadrli damlar</h2>
+            <div class="divider"></div>
+            <img src="xotira2.jpg" class="album-img" alt="Xotira 2">
+            <p>Biz birga oʻtkazgan har bir kun, qalbimning eng toʻridan joy olgan oʻchmas va shirin xotiradir.</p>
+            <a href="#p-x3" class="btn">Keyingi sahifa ➡️</a>
+            <div class="page-number">Xotira: 2/5</div>
+        </div>
+    </section>
+
+    <!-- 6-SAHIFA: XOTIRA 3 -->
+    <section id="p-x3" class="page-section">
+        <div class="card">
+            <h2>✨ Begubor va go'zal</h2>
+            <div class="divider"></div>
+            <img src="xotira3.jpg" class="album-img" alt="Xotira 3">
+            <p>Sening qalbing shunchalik beguborki, bu goʻzallik atrofingdagi har bir insonga xotirjamlik ulashadi.</p>
+            <a href="#p-x4" class="btn">Keyingi sahifa ➡️</a>
+            <div class="page-number">Xotira: 3/5</div>
+        </div>
+    </section>
+
+    <!-- 7-SAHIFA: XOTIRA 4 -->
+    <section id="p-x4" class="page-section">
+        <div class="card">
+            <h2>🎈 Doimo hamrohingman</h2>
+            <div class="divider"></div>
+            <img src="xotira4.jpg" class="album-img" alt="Xotira 4">
+            <p>Qadaming qayerga borsa, oʻsha yerda quvonch va baxt kulib boqsindeyman. Sen faqat eng yaxshilariga loyiqsan.</p>
+            <a href="#p-x5" class="btn">Keyingi sahifa ➡️</a>
+            <div class="page-number">Xotira: 4/5</div>
+        </div>
+    </section>
+
+    <!-- 8-SAHIFA: XOTIRA 5 -->
+    <section id="p-x5" class="page-section">
+        <div class="card">
+            <h2>❤️ Orzular sari</h2>
+            <div class="divider"></div>
+            <img src="xotira5.jpg" class="album-img" alt="Xotira 5">
+            <p>Sening har bir orzuing, har bir maqsading kelajakda goʻzal bir haqiqatga aylanishini tilayman.</p>
+            <a href="#p-final" class="btn">Yuragimdagi Gaplarim 💌</a>
+            <div class="page-number">Xotira: 5/5</div>
+        </div>
+    </section>
+
+    <!-- 9-SAHIFA: YURAGIMDAGI GAPLAR -->
+    <section id="p-final" class="page-section">
+        <div class="card" style="max-height: 90vh; overflow-y: auto;">
+            <h2>❤️ Yuragimdagi Gaplar</h2>
+            <div class="divider"></div>
+            <img src="rasm.jpg" class="album-img" alt="Safiya Final">
+            <p>Safiyam, tug’ilgan kuning bilan… 🤍<br><br>
+            Bugun oddiy sana emas. Bugun bu dunyo yana bir bor shukr qiladigan kun. Chunki aynan shu kunda sen dunyoga kelgansan. Balki bu kun boshqalar uchun shunchaki taqvimdagi sana bo’lar, lekin men uchun esa qalbimda alohida ma’no kasb etadigan kun.<br><br>
+            Senga tilagim shuki, hayot seni hech qachon mehrga zor qilmasin. Qalbingni sindirishga uringanlar emas, uni asraydigan insonlar uchrasin. Ko’zlaringga yosh kelsa ham, u faqat quvonchdan bo’lsin. Har bir qilgan duoying o’z vaqtida ijobat topsin, har bir orzuing seni kutib turgan haqiqatga aylansin.<br><br>
+            Sen baxtni izlaydigan emas, baxt o’zi seni izlab topadigan inson bo’lgin. Chunki sen bunga loyiqsan. Hayot yo’llaring doim nurli, qadaming qayerga borsa, o’sha yerga baraka va xotirjamlik hamrohing bo’lib borsin.<br><br>
+            Shuni bilki, ba’zi insonlar umrimizga tasodifan kiradi, ammo izlari bir umr qalbimizdan o’chmaydi. Sen ham shunday insonsan. Sening borligingning o’zi ko’p narsani o’zgartirishga qodir.<br><br>
+            Alloh seni har qanday g’amdan, ko’ngil og’rig’idan va ko’rinadigan-ko’rinmaydigan balolardan asrasin. Onangning duolari, otangning roziligi va Yaratganning rahmati doimo seni o’rab tursin.<br><br>
+            Tug’ilgan kuning bilan, Safiyam. Yangi yoshing seni nafaqat ulg’aytirsin, balki qalbingni yanada go’zallashtirsin. Hayoting shunday go’zal o’tsinki, orqaga qaraganingda afsus emas, faqat shukr aytadigan xotiralaring ko’p bo’lsin. Va eng muhimi, hech qachon o’zingni qadrsiz his qilma. Chunki ba’zi insonlarning borligi ham kimningdir butun olamini yoritishga yetadi. Sen ana shunday insonsan. Baxt seni hech qachon tark etmasin. Tug’ilgan kuning muborak bo’lsin, Safiyam. 🤍</p>
+            <a href="#p-start" class="btn">🔄 Boshiga qaytish</a>
+        </div>
+    </section>
+
+</body>
+</html>
